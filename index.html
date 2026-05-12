@@ -14,27 +14,30 @@
 
 <body>
 
-    <div id="login-container">
+    <div class="container  bg-info rounded-4 p-3" style="width: 500px;">
     
+        <form >
     <h1>Login</h1>
 
       
 
-             <form>
+             
         <label><b>Username</b></label>
-        <input type="text" id="user" class="my-input" placeholder="Enter username">
-
+        <br>
+        <input type="text" id="user" class="form-control" placeholder="Enter username">
+            <br>
             <label><b>Password</b></label>
-            <input type="password" id="pass" class="my-input" placeholder="Enter password">
+            <br>
+            <input type="password" id="pass" class="form-control" placeholder="Enter password">
             
-
+            <br>
             <div class="form-check">
             <input type="checkbox" id="stay" class="form-check-input" onclick="check()">
             <label for="stay"> Remember me</label>
             <p id ="display"></p>
             </div>
 
-        <button type="button" class="login-btn" onclick="validate()">Login</button>
+        <button type="button" class="btn btn-dark" onclick="validate()">Login</button>
         </form>
     </div>
 
